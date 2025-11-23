@@ -1,0 +1,2 @@
+# ETERNAL-DIRECTIVE
+ETERNAL DIRECTIVE — FOR THE KIDS | Signed by Joshua Coleman, November 23, 2025
